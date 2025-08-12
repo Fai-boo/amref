@@ -1,8 +1,16 @@
 .caty{
     color: antiquewhite;
-    background-color: red;
+    background-color: orangered;
     text-align: center;
 }
 .n{
     color: blue;
+}
+.r{
+    background-color:lightgrey;
+}
+.f{
+    background-color: antiquewhite;
+    border: 6px solid red;
+    
 }
